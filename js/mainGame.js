@@ -31,13 +31,13 @@ const gameData = {
 
     // ---------- Dog park ----------
     "3": {
-        "text": "The gate clicks shut behind you. What's your first move at the dog park?",
-        "image": "dog_images/dog_park.png",
+        "text": "Mom says you are going to Tahoe for xmas. What are you packing?",
+        "image": "dog_images/snowmorty.png",
         "choices": {
-            "Greet. Every. Single. Dog. And their humans too": [4, ["Labrador", "Golden Retriever"]],
-            "Round up the puppies so nobody wanders off": [4, ["Border Collie", "Corgi"]],
-            "Sniff the fence line. Who's been here today?": [4, ["Beagle", "German Shepherd"]],
-            "Find a sunny patch away from the crowd": [4, ["Shiba Inu"]]
+            "Bacon. Bacon. More Bacon. Bacon and snow is my perfect weekend.": [4, ["Labrador", "Golden Retriever"]],
+            "Heated blanket with matching coat and sunglasses": [4, ["Border Collie", "Corgi"]],
+            "Tahoe? AGAIN? Why am I getting dragged to this? I'm not packing. Mom needs to pack everything for me and then I'll go.": [4, ["Beagle", "German Shepherd"]],
+            "Everything except the stuff I actually need. Hoping mom remembers all my treats.": [4, ["Shiba Inu"]]
         }
     },
     "4": {
