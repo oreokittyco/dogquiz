@@ -9,13 +9,13 @@
 //   Shiba Inu        - The Independent One: independent, reserved with strangers, dramatic
 const gameData = {
     "1": {
-        "text": "You and your pup pals are planning a day out in Barksville. What are you packing?",
-        "image": "dog_images/packing.png",
+        "text": "Your boss emails you a task and says it's important and urgent. So how do you respond?",
+        "image": "dog_images/workingmorty.png",
         "choices": {
-            "Three tennis balls. One is never enough": [2, ["Labrador", "Border Collie"]],
-            "A stick you found. It's a very good stick": [2, ["Husky", "Beagle"]],
-            "Snacks and water bowls for everyone": [2, ["Golden Retriever", "Border Collie"]],
-            "Nothing. I travel light": [2, ["Shiba Inu", "Corgi"]]
+            "Puppuccino break!": [2, ["Labrador", "Border Collie"]],
+            "The only thing urgent and important is snack time.": [2, ["Husky", "Beagle"]],
+            "Maybe I'll get a treat if I finish super early!": [2, ["Golden Retriever", "Border Collie"]],
+            "What email?": [2, ["Shiba Inu", "Corgi"]]
         }
     },
     "2": {
