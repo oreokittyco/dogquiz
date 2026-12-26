@@ -29,7 +29,7 @@ const gameData = {
         }
     },
 
-    // ---------- Dog park ----------
+    // ---------- Tahoe Time ----------
     "3": {
         "text": "Mom says you are going to Tahoe for xmas. What are you packing?",
         "image": "dog_images/snowmorty.png",
