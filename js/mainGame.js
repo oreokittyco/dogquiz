@@ -41,13 +41,13 @@ const gameData = {
         }
     },
     "4": {
-        "text": "A squirrel sits on a branch and chitters, \"Nice collar. Did your human pick it out?\" Rude.",
-        "image": "dog_images/squirrel.png",
+        "text": "After a long 2 minutes of chasing squirrels with friends, all you want to do is...",
+        "image": "dog_images/sleepymorty.png",
         "choices": {
-            "BARK AT IT. Bark until the tree is embarrassed": [5, ["Corgi", "Beagle"]],
-            "Plan a pincer attack with your friends": [5, ["Border Collie", "German Shepherd"]],
-            "Try to climb the tree. How hard can it be?": [5, ["Husky", "Labrador"]],
-            "Stare at it in silence until it gets uncomfortable": [5, ["Shiba Inu"]]
+            "do it again. this booty isn't staying thicc on its own.": [5, ["Corgi", "Beagle"]],
+            "take a nice long nap. too much sensory experience": [5, ["Border Collie", "German Shepherd"]],
+            "go to the beach then stop by in n out then meet friends for puppucino. I am just getting started.": [5, ["Husky", "Labrador"]],
+            "eat bacon": [5, ["Shiba Inu"]]
         }
     },
     "5": {
