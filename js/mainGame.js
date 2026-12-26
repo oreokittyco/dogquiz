@@ -23,7 +23,7 @@ const gameData = {
         "image": "dog_images/mortychomp.png",
         "choices": {
             "think your mom is the greatest for looking out for you and making sure your stay healthy.": [3, ["Labrador", "Corgi", "Border Collie"]],
-            "Curtly tell her to leave the watermelon on the table. MAYBE you'll eat it. You wonder, "Is anyone in my life is competent? Do I have to do everything myself?"": [3, ["Husky", "Labrador", "Golden Retriever"]],
+            "Curtly tell her to leave the watermelon on the table. MAYBE you'll eat it. You wonder, \"Is anyone in my life is competent? Do I have to do everything myself?"\": [3, ["Husky", "Labrador", "Golden Retriever"]],
             "are debating if getting up from your cozy warm bed for watermelon is worth it.": [3, ["Beagle", "German Shepherd", "Husky"]],
             "make a deal with mom. For her mistake, you get TWO double patty bacon cheeseburgers next time.": [3, ["Shiba Inu", "Golden Retriever"]]
         }
