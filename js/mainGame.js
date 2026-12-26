@@ -19,13 +19,13 @@ const gameData = {
         }
     },
     "2": {
-        "text": "Tails are wagging! Where is the pack headed?",
-        "image": "dog_images/where_to.png",
+        "text": "Mom brings back strawberries, but you specifically asked for a double patty bacon cheeseburger. You",
+        "image": "dog_images/mortychomp.png",
         "choices": {
-            "The dog park, obviously": [3, ["Labrador", "Corgi", "Border Collie"]],
-            "The beach! Sand! Waves! Seagulls!": [6, ["Husky", "Labrador", "Golden Retriever"]],
-            "The woods. So many smells to catch up on": [9, ["Beagle", "German Shepherd", "Husky"]],
-            "A chill hang in your friend's backyard": [12, ["Shiba Inu", "Golden Retriever"]]
+            "think your mom is the greatest for looking out for you and making sure you make the healthy choice.": [3, ["Labrador", "Corgi", "Border Collie"]],
+            "pout and tell her to leave the watermelon on the table. MAYBE you'll eat it. Does anyone care? Do I have to do everything myself?": [3, ["Husky", "Labrador", "Golden Retriever"]],
+            "are debating if getting up from your cozy warm bed for watermelon is worth it.": [3, ["Beagle", "German Shepherd", "Husky"]],
+            "make a deal with mom. For her mistake, you get TWO double patty bacon cheeseburgers next time.": [3, ["Shiba Inu", "Golden Retriever"]]
         }
     },
 
