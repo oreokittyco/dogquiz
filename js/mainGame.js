@@ -51,14 +51,13 @@ const gameData = {
         }
     },
     "5": {
-        "text": "Your friend throws the ball way too far. It rolls under the fence and into a glowing, \
-                 humming hole in the ground...",
-        "image": "dog_images/glowing_hole.png",
+        "text": "Your mom surprises you with another holiday appropriate outfit. Your eyes say: ",
+        "image": "dog_images/eastermorty.png",
         "choices": {
-            "That's MY ball. Diving in": [15, ["Labrador", "Husky"]],
-            "Warn everyone to stay back, then go in first to check": [15, ["German Shepherd", "Golden Retriever"]],
-            "Calculate the angle of the hole before jumping": [15, ["Border Collie"]],
-            "It's not my ball. Not my problem. (Gets dragged in anyway)": [15, ["Shiba Inu", "Corgi"]]
+            "Bitch are you crazy?": [15, ["Labrador", "Husky"]],
+            "I see the ears, the jacket.. ok Where's the matching scarf?": [15, ["German Shepherd", "Golden Retriever"]],
+            "Photoshoot!": [15, ["Border Collie"]],
+            "If you can put it on me while I'm sleeping do whatever you want lady.": [15, ["Shiba Inu", "Corgi"]]
         }
     },
 
