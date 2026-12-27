@@ -54,7 +54,7 @@ const gameData = {
         "text": "Your mom surprises you with another holiday appropriate outfit. Your eyes say: ",
         "image": "dog_images/eastermorty.png",
         "choices": {
-            "Beh, are you crazy?": [6, ["Labrador", "Husky"]],
+            "Bleh, are you crazy?": [6, ["Labrador", "Husky"]],
             "I see the ears, the jacket.. ok Where's the matching scarf?": [6, ["German Shepherd", "Golden Retriever"]],
             "Photoshoot!": [6, ["Border Collie"]],
             "If you can put it on me while I'm sleeping do whatever you want lady.": [6, ["Shiba Inu", "Corgi"]]
