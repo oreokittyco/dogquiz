@@ -63,13 +63,13 @@ const gameData = {
 
     // ---------- Beach ----------
     "6": {
-        "text": "Sand between your paws and salty wind in your ears! What are you doing first?",
-        "image": "dog_images/beach.png",
+        "text": "You are watching Stranger Things with mom and dad. You can sense the scary part is about to come on. You look to your parents and say: ",
+        "image": "dog_images/surprisedmorty.png",
         "choices": {
-            "Straight into the ocean. Fetch the waves!": [7, ["Labrador", "Golden Retriever"]],
-            "Dig a hole so deep you reach the other side": [7, ["Husky", "Beagle"]],
-            "Herd the seagulls into a neat little group": [7, ["Border Collie", "Corgi"]],
-            "Guard everyone's towels like it's your job": [7, ["German Shepherd", "Shiba Inu"]]
+            "I'm basically a grown up (considering you two act like children). Trust me. I can handle this.": [7, ["Labrador", "Golden Retriever"]],
+            "Mom...cover my eyes and hold me!": [7, ["Husky", "Beagle"]],
+            "Is it still on? Sorry I fell asleep.": [7, ["Border Collie", "Corgi"]],
+            "Where's the popcorn?": [7, ["German Shepherd", "Shiba Inu"]]
         }
     },
     "7": {
